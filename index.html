@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Step-by-step guide on how to login to TWC email (now Spectrum Webmail). Troubleshoot login issues and access your Time Warner Cable email from any device.">
+    <meta name="keywords" content="TWC email login, Spectrum webmail, Time Warner Cable email, RR email sign in, Spectrum email access">
+    
+    <!-- Search Engine Verification -->
+    <meta name="google-site-verification" content="lU6MgVAmLQXn6EdigLoRQJ7jv9PkygMrLRQtjbuk5xQ" />
+    <meta name="msvalidate.01" content="649552A7F8FC8C674CD07172F20F2D02" />
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://www.spectrum.net/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://www.spectrum.net/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://www.spectrum.net/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://www.spectrum.net/favicon-16x16.png">
+    
+    <title>How to Login to TWC Email (Spectrum Webmail) - Complete 2024 Guide</title>
+    <style>
+        :root {
+            --primary: #5e35b1;
+            --secondary: #3949ab;
+            --accent: #7c4dff;
+            --light: #f5f5f5;
+            --dark: #212121;
+            --success: #43a047;
+            --warning: #ff9800;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        
+        .logo img {
+            height: 40px;
+        }
+        
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 25px;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+        
+        /* Main Content */
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        article {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        h2 {
+            color: var(--primary);
+            margin-top: 0;
+            border-bottom: 2px solid var(--light);
+            padding-bottom: 10px;
+        }
+        
+        .step {
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 1px dashed #eee;
+        }
+        
+        .step-number {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            width: 30px;
+            height: 30px;
+            text-align: center;
+            line-height: 30px;
+            border-radius: 50%;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        
+        /* Sidebar */
+        .sidebar {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            align-self: start;
+            position: sticky;
+            top: 100px;
+        }
+        
+        .sidebar h3 {
+            margin-top: 0;
+            color: var(--secondary);
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--light);
+        }
+        
+        .quick-links {
+            list-style: none;
+        }
+        
+        .quick-links li {
+            margin-bottom: 10px;
+        }
+        
+        .quick-links a {
+            color: var(--dark);
+            text-decoration: none;
+            display: block;
+            padding: 8px 10px;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        
+        .quick-links a:hover {
+            background: var(--light);
+            color: var(--primary);
+            padding-left: 15px;
+        }
+        
+        /* Login Box */
+        .login-box {
+            background: var(--light);
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border-left: 4px solid var(--accent);
+            text-align: center;
+        }
+        
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .btn:hover {
+            background: var(--secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .btn-login {
+            background: var(--success);
+        }
+        
+        .btn-login:hover {
+            background: #2e7d32;
+        }
+        
+        .btn-large {
+            padding: 15px 30px;
+            font-size: 1.1rem;
+        }
+        
+        /* Troubleshooting */
+        .troubleshooting {
+            background: #fff8e1;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border-left: 4px solid var(--warning);
+        }
+        
+        .troubleshooting h3 {
+            margin-top: 0;
+            color: #ff8f00;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 50px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-column h3 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #bdbdbd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #424242;
+            color: #bdbdbd;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 20px;
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav ul li {
+                margin: 10px 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Start of Zendesk Widget script -->
+    <script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=7668c976-0fb7-47ee-8740-3e9115bdb10f"> </script>
+    <!-- End of Zendesk Widget script -->
+    
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="https://media.istockphoto.com/id/1474482824/vector/modern-road-running-symbol-vector-illustration.jpg?s=612x612&w=0&k=20&c=LYfhDTKHGt0WH97duS8qqwS1sZmpzVSWhqlS8PiB9U4=" alt="TWC Email Help">
+                <span class="logo-text">TWC Email Help</span>
+            </a>
+            
+            <button class="mobile-menu-btn">☰</button>
+            
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#guide">Login Guide</a></li>
+                    <li><a href="#troubleshooting">Troubleshooting</a></li>
+                    <li><a href="#mobile">Mobile Access</a></li>
+                    <li><a href="https://roadrunneraccount.net" class="btn btn-login">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>How to Login to TWC Email</h1>
+            <p>Your complete guide to accessing Time Warner Cable email through Spectrum Webmail with step-by-step instructions.</p>
+            <a href="https://roadrunneraccount.net" class="btn btn-login btn-large">Login to TWC Email Now</a>
+        </div>
+    </section>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <article id="guide">
+                <h2>Complete TWC Email Login Guide</h2>
+                <p>Since Spectrum acquired Time Warner Cable (TWC), all TWC email accounts have been migrated to Spectrum's webmail system. Here's how to access your email:</p>
+                
+                <div class="login-box">
+                    <h3>Quick Login Access</h3>
+                    <p>To immediately access your TWC email account:</p>
+                    <ol>
+                        <li>Go to Spectrum's official webmail portal</li>
+                        <li>Enter your full TWC email address</li>
+                        <li>Type your password</li>
+                        <li>Click "Sign In"</li>
+                    </ol>
+                    <a href="https://roadrunneraccount.net" class="btn btn-login" target="_blank">Go to Login Page</a>
+                </div>
+                
+                <div class="step">
+                    <h3><span class="step-number">1</span> Navigate to Spectrum Webmail</h3>
+                    <p>To access your former TWC email, you must now use Spectrum's webmail portal:</p>
+                    <ul>
+                        <li>Primary login URL: <strong>https://webmail.spectrum.net</strong></li>
+                        <li>Alternative URL: <strong>https://www.spectrum.net/login</strong></li>
+                    </ul>
+                    <p>Bookmark this page to avoid phishing sites pretending to be Spectrum.</p>
+                </div>
+                
+                <div class="step">
+                    <h3><span class="step-number">2</span> Enter Your TWC Email Credentials</h3>
+                    <p>On the Spectrum login page:</p>
+                    <ul>
+                        <li>For email address: Enter your <strong>full TWC email</strong> (username@twc.com)</li>
+                        <li>For password: Enter your existing TWC email password</li>
+                        <li>Check "Remember me" only if using a personal device</li>
+                    </ul>
+                </div>
+                
+                <div class="step">
+                    <h3><span class="step-number">3</span> Access Your Email Dashboard</h3>
+                    <p>After successful login, you'll see your email dashboard where you can:</p>
+                    <ul>
+                        <li>View and manage your TWC email inbox</li>
+                        <li>Compose new emails from your @twc.com address</li>
+                        <li>Access your saved contacts</li>
+                        <li>Manage email settings and folders</li>
+                    </ul>
+                </div>
+                
+                <div class="troubleshooting" id="troubleshooting">
+                    <h3>Common TWC Email Login Issues</h3>
+                    <p>If you're having trouble accessing your account:</p>
+                    <ul>
+                        <li><strong>Password issues:</strong> Use the "Forgot Password?" link to reset</li>
+                        <li><strong>Account not recognized:</strong> Ensure you're using @twc.com (not @rr.com)</li>
+                        <li><strong>Browser problems:</strong> Clear cache/cookies or try Chrome/Firefox</li>
+                        <li><strong>Account locked:</strong> Wait 30 minutes after failed attempts</li>
+                        <li><strong>Still stuck?</strong> Contact Spectrum support at 1-855-707-7328</li>
+                    </ul>
+                </div>
+                
+                <h2 id="mobile">Accessing TWC Email on Mobile</h2>
+                <p>You can access your TWC email on smartphones and tablets:</p>
+                
+                <h3>Mobile Browser Method</h3>
+                <ol>
+                    <li>Open Chrome, Safari, or other browser</li>
+                    <li>Go to <strong>https://webmail.spectrum.net</strong></li>
+                    <li>Enter your TWC email credentials</li>
+                </ol>
+                
+                <h3>Mobile Email App Setup</h3>
+                <p>For email app configuration:</p>
+                <ul>
+                    <li><strong>Incoming Server:</strong> mail.twc.com</li>
+                    <li><strong>Port:</strong> 993 (IMAP) or 995 (POP3)</li>
+                    <li><strong>SSL:</strong> Enabled</li>
+                    <li><strong>Outgoing Server:</strong> mail.twc.com</li>
+                    <li><strong>Port:</strong> 465 or 587</li>
+                    <li><strong>Authentication:</strong> Required</li>
+                </ul>
+                
+                <h2>TWC Email Security Tips</h2>
+                <ul>
+                    <li>Change password every 3-6 months</li>
+                    <li>Use a unique password not shared with other accounts</li>
+                    <li>Enable two-factor authentication if available</li>
+                    <li>Watch for phishing emails pretending to be Spectrum</li>
+                    <li>Always log out on shared computers</li>
+                </ul>
+            </article>
+            
+            <aside class="sidebar">
+                <h3>Quick Links</h3>
+                <ul class="quick-links">
+                    <li>TWC Email Login</li>
+                    <li>Spectrum Email Support</li>
+                    <li>Reset Password</li>
+                    <li>Contact Customer Service</li>
+                </ul>
+                
+                <h3>Related Guides</h3>
+                <ul class="quick-links">
+                    <li><a href="#">Migrating from TWC to Spectrum Email</a></li>
+                    <li><a href="#">TWC Email Server Settings</a></li>
+                    <li><a href="#">Transferring TWC Email to Gmail</a></li>
+                    <li><a href="#">Spectrum Webmail Features</a></li>
+                </ul>
+                
+                <div style="margin-top: 30px; background: #e3f2fd; padding: 20px; border-radius: 8px;">
+                    <h3 style="margin-top: 0;">Need Immediate Help?</h3>
+                    <p>Spectrum customer support for TWC email issues:</p>
+                    <p><strong>Phone:</strong> 1-855-707-7328</p>
+                    <p><strong>Live Chat:</strong> Available on Spectrum.net</p>
+                    <p><strong>Twitter:</strong> @Ask_Spectrum</p>
+                </div>
+            </aside>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>TWC Email Help</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#guide">Login Guide</a></li>
+                        <li><a href="#troubleshooting">Troubleshooting</a></li>
+                        <li><a href="#mobile">Mobile Access</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                      
+                        <li>Spectrum Support</li>
+                        <li>Terms of Service</li>
+                        <li>Privacy Policy</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li>Email Us</li>
+                        <li>Call Support</li>
+                        <li><a href="#">Live Chat</a></li>
+                        <li><a href="#">Feedback</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2024 TWC Email Help Center. This is an independent guide not affiliated with Spectrum or Charter Communications.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
